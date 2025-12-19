@@ -8,12 +8,6 @@
 [![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-1.4.0+-blue)](https://www.sqlalchemy.org/)
 [![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)](https://www.docker.com/)
 
-## Содержание
-- [Возможности](#возможности)
-- [Запуск локально](#запуск-локально)
-- [Запуск в Docker](#запуск-в-docker)
-- [API Документация](#api-документация)
-- [Структура проекта](#структура-проекта)
 
 ## Возможности
 
