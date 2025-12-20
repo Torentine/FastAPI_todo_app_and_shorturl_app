@@ -9,7 +9,7 @@ from typing import List, Optional
 from datetime import datetime
 from pydantic import BaseModel, Field
 
-from .models import Todo, get_db, init_db
+from models import Todo, get_db, init_db
 
 # Initialize the database tables
 init_db()

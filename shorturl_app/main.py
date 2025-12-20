@@ -11,7 +11,7 @@ from typing import Optional
 from datetime import datetime
 from pydantic import BaseModel, HttpUrl, Field
 
-from .models import URL, get_db, init_db, generate_short_id
+from models import URL, get_db, init_db, generate_short_id
 
 # Initialize the database tables
 init_db()
