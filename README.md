@@ -41,12 +41,13 @@ A combined service providing URL shortening and Todo management functionality, b
    .\myenv\Scripts\Activate
    ```
 
-3. Install dependencies:
+
+## Running the Services **LOCAL**
+
+1. Install dependencies:
    ```bash
    pip install -r requirements.txt
    ```
-
-## Running the Services
 
 ### URL Shortener
 
@@ -82,7 +83,7 @@ A combined service providing URL shortening and Todo management functionality, b
    - Swagger UI: http://localhost:8001/docs
    - ReDoc: http://localhost:8001/redoc
 
-## Running in Docker
+## **Running in Docker**
 
 ### Requirements
 - Docker installed
